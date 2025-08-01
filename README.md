@@ -104,9 +104,7 @@ Replace `kafka_vmX_ip` with real IPs or DNS names.
 
 ### 7. Dashboard Preview
 
-```markdown
-![Grafana Dashboard](https://github.com/SimonaCatanoiu/JMX-Exporter-Kafka.git/assets/Grafana_dashboard.png)
-```
+![Grafana Dashboard](assets/Grafana_dashboard.png)
 
 ## 8. Troubleshooting
 
